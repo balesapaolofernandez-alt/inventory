@@ -1,0 +1,238 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Ovo&display=swap');
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #ffffff;
+  font-family: 'Ovo', serif;
+  padding: 20px;
+}
+
+.login-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 25px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 360px;
+  padding: 48px 40px;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.login-header h1 {
+  color: #000000;
+  font-size: 24px;
+  margin: 0 0 8px 0;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  font-family: 'Outfit', sans-serif;
+}
+
+.login-header p {
+  color: #393939;
+  font-size: 13px;
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 0.3px;
+  font-family: 'Ovo', serif;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.error-message {
+  background-color: #f5f5f5;
+  color: #d32f2f;
+  padding: 12px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  border-left: 2px solid #d32f2f;
+  margin-bottom: 8px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-card .form-group label {
+  color: #000000;
+  font-weight: 500;
+  font-size: 13px;
+  letter-spacing: 0.2px;
+  font-family: 'Outfit', sans-serif;
+  text-transform: uppercase;
+}
+
+.login-card .form-group input {
+  padding: 11px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 25px !important;
+  font-size: 13px;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  background: #ffffff;
+  color: #000000;
+}
+
+.login-card .form-group input::placeholder {
+  color: #b0b0b0;
+}
+
+.login-card .form-group input:focus {
+  outline: none;
+  border-color: #000000;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.05);
+}
+
+.login-card .form-group input:disabled {
+  background-color: #f8f8f8;
+  cursor: not-allowed;
+  color: #999999;
+}
+
+.login-button {
+  padding: 11px 14px;
+  background: #000000;
+  color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-top: 8px;
+  font-family: 'Outfit', sans-serif;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.login-button:hover:not(:disabled) {
+  background: #ffffff;
+  color: #000000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.login-button:active:not(:disabled) {
+  background: #1a1a1a;
+  color: #ffffff;
+}
+
+.login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 24px;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 24px;
+}
+
+.login-footer p {
+  margin: 6px 0;
+  font-size: 12px;
+  color: #393939;
+  font-family: 'Ovo', serif;
+}
+
+.login-footer a {
+  color: #000000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s ease;
+  border-bottom: 1px solid #000000;
+}
+
+.login-footer a:hover {
+  color: #393939;
+  border-bottom-color: #393939;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .login-card {
+    max-width: 100%;
+    padding: 40px 32px;
+  }
+
+  .login-header h1 {
+    font-size: 22px;
+  }
+
+  .login-header p {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-container {
+    padding: 16px;
+  }
+
+  .login-card {
+    padding: 32px 24px;
+  }
+
+  .login-header {
+    margin-bottom: 24px;
+  }
+
+  .login-header h1 {
+    font-size: 20px;
+  }
+
+  .login-form {
+    gap: 14px;
+  }
+
+  .login-card .form-group input {
+    padding: 10px 11px;
+    font-size: 14px;
+  }
+
+  .login-button {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 360px) {
+  .login-card {
+    padding: 24px 16px;
+  }
+
+  .login-header h1 {
+    font-size: 18px;
+  }
+
+  .login-header p {
+    font-size: 11px;
+  }
+
+  .login-footer p {
+    font-size: 11px;
+  }
+}
