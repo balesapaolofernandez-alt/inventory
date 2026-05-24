@@ -11,8 +11,8 @@ const App = () => {
   const getPageFromHash = () => {
     const hash = window.location.hash.replace('#', '')
 
-    if (hash === '/forgot-password') return 'forgot-password'
-    if (hash === '/signup') return 'signup'
+    if (hash === 'forgot-password') return 'forgot-password'
+    if (hash === 'signup') return 'signup'
 
     return 'login'
   }
