@@ -77,7 +77,7 @@ const Login = () => {
         </form>
 
         <div className="login-footer">
-          <p>Don't have an account? <a href="/Signup">Sign up</a></p>
+          <p>Don't have an account? <a href="#signup">Sign up</a></p>
           <p><a href="#forgot-password">Forgot password?</a></p>
         </div>
       </div>
